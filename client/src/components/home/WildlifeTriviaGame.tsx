@@ -357,20 +357,23 @@ const WildlifeTriviaGame = () => {
               <h3 className="text-2xl font-bold mb-4 text-primary">Quiz Complete!</h3>
               <p className="text-lg mb-2">Your score:</p>
               <div className="text-4xl font-bold mb-6 text-primary">
-                {score} / {triviaQuestions.length}
+                {score} / {currentQuestions.length}
               </div>
               <p className="mb-6 text-neutral-700">
-                {score === triviaQuestions.length 
+                {score === currentQuestions.length 
                   ? "Amazing! You're a wildlife expert!"
-                  : score >= Math.floor(triviaQuestions.length * 0.7)
+                  : score >= Math.floor(currentQuestions.length * 0.7)
                     ? "Great job! You know your wildlife facts well!"
-                    : score >= Math.floor(triviaQuestions.length * 0.5)
+                    : score >= Math.floor(currentQuestions.length * 0.5)
                       ? "Good effort! You've learned some interesting wildlife facts."
                       : "Thanks for playing! There's always more to learn about our amazing wildlife."
                 }
               </p>
+              <p className="mb-4 text-sm text-blue-600">
+                Play again to discover more wildlife facts!
+              </p>
               <motion.button
-                onClick={startGame}
+                onClick={restartGame}
                 className="bg-primary hover:bg-primary/90 text-white py-3 px-8 rounded-full font-semibold transition duration-300"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
