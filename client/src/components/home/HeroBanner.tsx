@@ -1,0 +1,47 @@
+import { Button } from "@/components/ui/button";
+
+const HeroBanner = () => {
+  return (
+    <section id="home" className="relative">
+      {/* Hero image with overlay */}
+      <div 
+        className="relative h-[80vh] bg-cover bg-center" 
+        style={{ backgroundImage: `url('https://images.unsplash.com/photo-1518709414768-a88981a4515d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')` }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
+        
+        <div className="container mx-auto px-4 h-full flex items-center relative z-10">
+          <div className="max-w-3xl text-white">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 font-heading">
+              Helping Wildlife in Hull & East Yorkshire
+            </h1>
+            <p className="text-xl md:text-2xl mb-8 text-white/90">
+              Rescuing, rehabilitating, and releasing British wildlife in need since 2010
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <a href="#support" className="bg-accent hover:bg-yellow-600 text-white py-3 px-8 rounded-full font-semibold text-lg text-center transition duration-300">
+                Donate Now
+              </a>
+              <a href="#rescue" className="bg-white hover:bg-neutral-200 text-primary py-3 px-8 rounded-full font-semibold text-lg text-center transition duration-300">
+                Wildlife Emergency
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Emergency contact banner */}
+      <div className="bg-red-600 py-3 text-white text-center">
+        <div className="container mx-auto px-4">
+          <p className="font-medium">
+            <i className="fas fa-exclamation-triangle mr-2"></i> 
+            Wildlife emergency? Call our 24/7 rescue line: 
+            <a href="tel:+441234567890" className="font-bold underline hover:no-underline ml-1">01234 567890</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroBanner;
