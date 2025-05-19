@@ -37,23 +37,39 @@ const EmailSubscribe = ({
       const validatedData = emailSchema.parse({ email, name });
 
       // Send subscription request to the server
-      const response = await apiRequest("POST", "/api/subscribe", validatedData);
+      const response = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(validatedData),
+      });
+      
+      const data = await response.json();
       
       if (!response.ok) {
-        const errorData = await response.json();
-        throw new Error(errorData.message || "Failed to subscribe");
+        throw new Error(data.message || "Failed to subscribe");
       }
 
       // Reset form fields
       setEmail("");
       setName("");
       
-      // Show success message
-      toast({
-        title: "Subscription Successful!",
-        description: "Thank you for subscribing to our newsletter.",
-        variant: "default"
-      });
+      // Handle already subscribed case
+      if (data.alreadySubscribed) {
+        toast({
+          title: "Already Subscribed",
+          description: "This email is already on our mailing list.",
+          variant: "default"
+        });
+      } else {
+        // Show success message
+        toast({
+          title: "Subscription Successful!",
+          description: "Thank you for subscribing to our newsletter.",
+          variant: "default"
+        });
+      }
     } catch (error: any) {
       // Handle validation errors
       if (error instanceof z.ZodError) {
