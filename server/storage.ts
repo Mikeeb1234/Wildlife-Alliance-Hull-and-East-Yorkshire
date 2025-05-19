@@ -13,13 +13,39 @@ import { db } from "./db";
 import { eq } from "drizzle-orm";
 
 export interface IStorage {
+  // User management
   getUser(id: number): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  updateUser(id: number, data: Partial<InsertUser>): Promise<User>;
+  
+  // Contact messages
   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
+  
+  // Email subscribers
   getSubscriberByEmail(email: string): Promise<Subscriber | undefined>;
   createSubscriber(subscriber: InsertSubscriber): Promise<Subscriber>;
   getAllSubscribers(): Promise<Subscriber[]>;
+  
+  // Volunteer portal
+  getVolunteerShifts(userId: number): Promise<VolunteerShift[]>;
+  createVolunteerShift(shift: InsertVolunteerShift): Promise<VolunteerShift>;
+  updateVolunteerShift(id: number, data: Partial<InsertVolunteerShift>): Promise<VolunteerShift>;
+  deleteVolunteerShift(id: number): Promise<boolean>;
+  
+  // Resources
+  getResources(accessLevel?: string): Promise<Resource[]>;
+  getResource(id: number): Promise<Resource | undefined>;
+  createResource(resource: InsertResource): Promise<Resource>;
+  updateResource(id: number, data: Partial<InsertResource>): Promise<Resource>;
+  deleteResource(id: number): Promise<boolean>;
+  
+  // Announcements
+  getAnnouncements(): Promise<Announcement[]>;
+  getAnnouncement(id: number): Promise<Announcement | undefined>;
+  createAnnouncement(announcement: InsertAnnouncement): Promise<Announcement>;
+  updateAnnouncement(id: number, data: Partial<InsertAnnouncement>): Promise<Announcement>;
+  deleteAnnouncement(id: number): Promise<boolean>;
 }
 
 export class DatabaseStorage implements IStorage {
