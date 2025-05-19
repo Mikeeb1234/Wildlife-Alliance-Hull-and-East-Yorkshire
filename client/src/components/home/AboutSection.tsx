@@ -33,13 +33,13 @@ const AboutSection = () => {
           
           <div className="space-y-6">
             <img 
-              src="https://pixabay.com/get/ga4a870da424c29234a0e10fd1c7416eb32d25ae1889cae61c6d461622b9fc289f623e92e385642a5a4c96adc6a48fe0be2cf2da1e0de9edcf746b35772496638_1280.jpg" 
-              alt="Wildlife Alliance team members" 
+              src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1280&h=800" 
+              alt="Fox in natural habitat - Wildlife Alliance" 
               className="w-full h-auto rounded-xl shadow-md"
             />
             <img 
-              src="https://pixabay.com/get/g1d4abe15af8891adafe294cfecb3111f201c7886408d0a3d8b33e1b80a1962742d954c4c8ea06af3faaaa102faf0b7bc5b2e96964734719862dab2068aa404d6_1280.jpg" 
-              alt="Wildlife volunteer with rehabilitated animal" 
+              src="https://images.unsplash.com/photo-1526423474733-3c94c73e2e50?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1280&h=800" 
+              alt="Hedgehog being rehabilitated - Wildlife Alliance" 
               className="w-full h-auto rounded-xl shadow-md"
             />
           </div>
