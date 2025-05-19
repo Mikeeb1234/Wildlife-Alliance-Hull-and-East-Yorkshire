@@ -51,17 +51,7 @@ const Footer = () => {
             </Link>
           </div>
 
-          <div className="md:col-span-3">
-            <h3 className="text-xl font-bold mb-4 font-heading">Newsletter</h3>
-            <div className="bg-white/10 rounded-lg p-4">
-              <EmailSubscribe 
-                title=""
-                description="Stay updated with our rescue stories, wildlife tips, and upcoming events."
-                buttonText="Subscribe"
-                className="bg-transparent p-0"
-              />
-            </div>
-          </div>
+
         </div>
         
         <hr className="border-white/20 mb-8" />
