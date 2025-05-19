@@ -23,8 +23,11 @@ const HeroBanner = () => {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 font-heading">
               Helping Wildlife in Hull & East Yorkshire
             </h1>
-            <p className="text-xl md:text-2xl mb-8 text-white/90">
+            <p className="text-xl md:text-2xl mb-4 text-white/90">
               Rescuing, rehabilitating, and releasing British wildlife in need since 2010
+            </p>
+            <p className="text-lg md:text-xl mb-8 text-white/90">
+              Here at The Wildlife Alliance, we are committed to helping animals of all shapes and sizes find their way in the world! With your help, we can endeavour to give animals a second chance when they find themselves in a pickle!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-3 px-8 rounded-full font-semibold text-lg text-center transition duration-300">
