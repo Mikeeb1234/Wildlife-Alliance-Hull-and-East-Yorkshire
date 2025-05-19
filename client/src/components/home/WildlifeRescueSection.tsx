@@ -137,36 +137,38 @@ const WildlifeRescueSection = () => {
               </div>
             </div>
             
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
-              <div className="p-1 text-center">
-                <h4 className="text-lg font-semibold text-primary">Deer Rehabilitation</h4>
-                <img 
-                  src="/assets/image_1747660377748.png" 
-                  alt="Wildlife rehabilitation - deer" 
-                  className="w-full h-auto object-contain mx-auto"
-                />
+            <div className="mt-6 grid grid-cols-3 gap-4">
+              <div className="rounded-xl overflow-hidden shadow-md bg-neutral-50">
+                <div className="p-1 text-center">
+                  <h4 className="text-sm font-semibold text-primary">Deer Rehabilitation</h4>
+                  <img 
+                    src="/assets/image_1747660377748.png" 
+                    alt="Wildlife rehabilitation - deer" 
+                    className="h-32 object-cover mx-auto"
+                  />
+                </div>
               </div>
-            </div>
-            
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
-              <div className="p-1 text-center">
-                <h4 className="text-lg font-semibold text-primary">Fox Rehabilitation</h4>
-                <img 
-                  src="/assets/image_1747657303916.png" 
-                  alt="Wildlife rehabilitation - fox" 
-                  className="w-full h-auto object-contain mx-auto"
-                />
+              
+              <div className="rounded-xl overflow-hidden shadow-md bg-neutral-50">
+                <div className="p-1 text-center">
+                  <h4 className="text-sm font-semibold text-primary">Fox Rehabilitation</h4>
+                  <img 
+                    src="/assets/image_1747657303916.png" 
+                    alt="Wildlife rehabilitation - fox" 
+                    className="h-32 object-cover mx-auto"
+                  />
+                </div>
               </div>
-            </div>
-            
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
-              <div className="p-1 text-center">
-                <h4 className="text-lg font-semibold text-primary">Bird Rehabilitation</h4>
-                <img 
-                  src="/assets/image_1747657276539.png" 
-                  alt="Wildlife rehabilitation - birds" 
-                  className="w-full h-auto object-contain mx-auto"
-                />
+              
+              <div className="rounded-xl overflow-hidden shadow-md bg-neutral-50">
+                <div className="p-1 text-center">
+                  <h4 className="text-sm font-semibold text-primary">Bird Rehabilitation</h4>
+                  <img 
+                    src="/assets/image_1747657276539.png" 
+                    alt="Wildlife rehabilitation - birds" 
+                    className="h-32 object-cover mx-auto"
+                  />
+                </div>
               </div>
             </div>
             
@@ -174,20 +176,20 @@ const WildlifeRescueSection = () => {
               <h3 className="text-xl font-bold mb-3 text-primary font-heading">Download Resources</h3>
               <ul className="space-y-3">
                 <li>
-                  <a href="/resources/wildlife-first-aid-guide.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
-                    <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
+                  <a href="/resources/wildlife-first-aid-guide.html" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                    <i className="fas fa-file-alt text-green-600 mr-3 text-xl"></i>
                     <span>Wildlife First Aid Guide</span>
                   </a>
                 </li>
                 <li>
-                  <a href="/resources/garden-wildlife-tips.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
-                    <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
+                  <a href="/resources/garden-wildlife-tips.html" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                    <i className="fas fa-file-alt text-green-600 mr-3 text-xl"></i>
                     <span>Garden Wildlife Tips</span>
                   </a>
                 </li>
                 <li>
-                  <a href="/resources/british-wildlife-guide.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
-                    <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
+                  <a href="/resources/british-wildlife-guide.html" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                    <i className="fas fa-file-alt text-green-600 mr-3 text-xl"></i>
                     <span>British Wildlife Guide</span>
                   </a>
                 </li>
