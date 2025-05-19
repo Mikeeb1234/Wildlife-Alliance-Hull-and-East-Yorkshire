@@ -24,6 +24,7 @@ const Home = () => {
         <SupportSection />
         <GallerySection />
         <NewsSection />
+        <NewsletterSection />
         <ContactSection />
       </main>
       <Footer />
