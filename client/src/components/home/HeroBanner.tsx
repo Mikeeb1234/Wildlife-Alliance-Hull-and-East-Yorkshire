@@ -6,10 +6,9 @@ const HeroBanner = () => {
     <section id="home" className="relative">
       {/* Hero image with overlay */}
       <div 
-        className="relative bg-cover bg-center" 
+        className="relative bg-cover bg-center h-[65vh]" 
         style={{ 
-          backgroundImage: `url('https://images.unsplash.com/photo-1504006833117-8886a355efbf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')`,
-          height: "calc(65vh - 60px)" // Subtract space for the emergency banner
+          backgroundImage: `url('https://images.unsplash.com/photo-1504006833117-8886a355efbf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')`
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
@@ -32,19 +31,8 @@ const HeroBanner = () => {
           </div>
         </div>
       </div>
-
-      {/* Emergency contact banner - with extra padding and completely separate from the hero */}
-      <div className="bg-red-600 py-6 text-white text-center border-t-4 border-red-700">
-        <div className="container mx-auto px-4">
-          <p className="font-medium text-lg">
-            <i className="fas fa-exclamation-triangle mr-2"></i> 
-            Wildlife emergency? Call our 24/7 rescue line: 
-            <a href="tel:+441482765361" className="font-bold underline hover:no-underline ml-1">01482 765361</a>
-          </p>
-        </div>
-      </div>
       
-      {/* Action buttons below the emergency banner */}
+      {/* Action buttons section */}
       <div className="bg-primary/5 py-8">
         <div className="container mx-auto px-4 text-center">
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
