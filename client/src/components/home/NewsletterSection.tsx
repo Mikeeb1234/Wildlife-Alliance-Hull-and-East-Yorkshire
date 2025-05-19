@@ -20,20 +20,12 @@ const NewsletterSection = () => {
                 />
               </div>
             </div>
-            <div 
-              className="md:w-1/2 h-64 md:h-auto bg-cover bg-center" 
-              style={{ backgroundImage: `url('https://images.unsplash.com/photo-1578003466049-5afeb6215446?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800')` }}
-            >
-              <div className="h-full w-full bg-primary/20 flex items-center justify-center">
-                <div className="p-8 text-white text-center">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 shadow-lg">
-                    <h3 className="text-xl font-bold mb-2">Stay Connected</h3>
-                    <p className="text-white/90">
-                      Be the first to know about wildlife emergencies and success stories in your area.
-                    </p>
-                  </div>
-                </div>
-              </div>
+            <div className="md:w-1/2 h-64 md:h-auto flex items-center justify-center p-6 bg-primary/5">
+              <img 
+                src="/assets/image_1747657445089.png" 
+                alt="Wildlife newsletter" 
+                className="max-w-full max-h-full object-contain rounded-lg shadow-md"
+              />
             </div>
           </div>
         </div>
