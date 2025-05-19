@@ -12,7 +12,7 @@ const HeroBanner = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
         
         <div className="container mx-auto px-4 h-full flex flex-col items-center justify-center relative z-10 pb-12">
-          <div className="mb-8 flex flex-col items-center">
+          <div className="mb-6 flex flex-col items-center">
             <img 
               src="/logo.png" 
               alt="The Wildlife Alliance - Hull & East Yorkshire" 
@@ -29,7 +29,7 @@ const HeroBanner = () => {
             <p className="text-base md:text-lg mb-6 text-white/90 max-w-2xl mx-auto">
               Here at The Wildlife Alliance, we are committed to helping animals of all shapes and sizes find their way in the world! With your help, we can endeavour to give animals a second chance when they find themselves in a pickle!
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
               <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-3 px-8 rounded-full font-semibold text-lg text-center transition duration-300">
                 Donate Now
               </Link>
