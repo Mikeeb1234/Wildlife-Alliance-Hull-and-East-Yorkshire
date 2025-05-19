@@ -127,7 +127,7 @@ const Donate = () => {
                       <div>
                         <h4 className="font-semibold text-lg mb-1">Emergency Response</h4>
                         <p className="text-neutral-600 text-sm">
-                          Help keep our 24/7 wildlife emergency rescue service operating all year round for animals in distress.
+                          Help keep our <span className="text-red-600 font-semibold">24/7</span> wildlife emergency rescue service operating all year round for animals in distress.
                         </p>
                       </div>
                     </div>

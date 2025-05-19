@@ -44,7 +44,7 @@ const Footer = () => {
             <p className="text-white/80 mb-2">Wildlife Emergency Hotline:</p>
             <a href="tel:+441482765361" className="text-white font-bold text-xl hover:underline mb-4 block">01482 765361</a>
             <p className="text-white/80 mb-4">
-              Available 24/7 for wildlife emergencies in Hull and East Yorkshire.
+              Available <span className="text-red-400 font-semibold">24/7</span> for wildlife emergencies in Hull and East Yorkshire.
             </p>
             <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300 inline-block">
               Support Our Work

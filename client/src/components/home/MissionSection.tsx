@@ -20,7 +20,7 @@ const MissionSection = () => {
             <div className="p-6">
               <h3 className="text-xl font-bold mb-3 text-primary font-heading">Rescue</h3>
               <p className="text-neutral-700">
-                Our trained volunteers respond to wildlife emergencies 24/7 throughout the Hull and East Yorkshire region to rescue animals in distress.
+                Our trained volunteers respond to wildlife emergencies <span className="text-red-600 font-semibold">24/7</span> throughout the Hull and East Yorkshire region to rescue animals in distress.
               </p>
             </div>
           </div>
