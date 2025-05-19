@@ -16,10 +16,7 @@ const AboutSection = () => {
                 <span className="text-3xl font-bold text-primary mb-2">500+</span>
                 <span className="text-neutral-700 text-center">Animals rescued yearly</span>
               </div>
-              <div className="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
-                <span className="text-3xl font-bold text-primary mb-2">30+</span>
-                <span className="text-neutral-700 text-center">Dedicated volunteers</span>
-              </div>
+
               <div className="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
                 <span className="text-3xl font-bold text-primary mb-2">24/7</span>
                 <span className="text-neutral-700 text-center">Emergency response</span>
