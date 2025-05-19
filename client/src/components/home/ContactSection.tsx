@@ -122,15 +122,6 @@ const ContactSection = () => {
                 <a href="https://facebook.com/TheWildlifeAlliance" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
                   <i className="fab fa-facebook-f text-xl"></i>
                 </a>
-                <a href="#" className="w-12 h-12 bg-sky-500 text-white rounded-full flex items-center justify-center hover:bg-sky-600 transition duration-300">
-                  <i className="fab fa-twitter text-xl"></i>
-                </a>
-                <a href="#" className="w-12 h-12 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700 transition duration-300">
-                  <i className="fab fa-instagram text-xl"></i>
-                </a>
-                <a href="#" className="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition duration-300">
-                  <i className="fab fa-youtube text-xl"></i>
-                </a>
               </div>
             </div>
           </div>
