@@ -10,6 +10,7 @@ import GallerySection from "@/components/home/GallerySection";
 import WildlifeTriviaGame from "@/components/home/WildlifeTriviaGame";
 import NewsletterSection from "@/components/home/NewsletterSection";
 import ContactSection from "@/components/home/ContactSection";
+import MailingListPopup from "@/components/shared/MailingListPopup";
 
 const Home = () => {
   return (
@@ -23,11 +24,14 @@ const Home = () => {
         <SuccessStoriesSection />
         <SupportSection />
         <GallerySection />
-        <WildlifeTriviaGame />
+        <div id="trivia-quiz">
+          <WildlifeTriviaGame />
+        </div>
         <NewsletterSection />
         <ContactSection />
       </main>
       <Footer />
+      <MailingListPopup />
     </div>
   );
 };

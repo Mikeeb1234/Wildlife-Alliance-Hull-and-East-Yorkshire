@@ -40,6 +40,7 @@ const Header = () => {
             <a href="#rescue" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Wildlife Rescue</a>
             <a href="#success-stories" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Success Stories</a>
             <a href="#gallery" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Gallery</a>
+            <a href="#trivia-quiz" className="text-primary bg-green-100 hover:bg-green-200 py-2 px-4 rounded-full font-medium transition duration-300">Animal Trivia Quiz</a>
             <a href="#contact" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Contact</a>
             <a href="tel:+441482765361" className="bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
               <i className="fas fa-phone-alt mr-1"></i> Emergency Rescue
@@ -65,6 +66,7 @@ const Header = () => {
             <a href="#rescue" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Wildlife Rescue</a>
             <a href="#success-stories" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Success Stories</a>
             <a href="#gallery" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Gallery</a>
+            <a href="#trivia-quiz" className="text-primary bg-green-100 hover:bg-green-200 py-2 px-4 rounded-full font-medium transition duration-300 text-center" onClick={() => setIsMenuOpen(false)}>Animal Trivia Quiz</a>
             <a href="#contact" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Contact</a>
             <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-2 px-4 rounded-full font-semibold text-center transition duration-300 mt-2" onClick={() => setIsMenuOpen(false)}>Donate</Link>
           </nav>
