@@ -125,43 +125,63 @@ const DonationForm = ({
 
     setIsLoading(true);
 
-    if (isSubscription) {
-      // For recurring donations, we need to confirm a SetupIntent
-      const { error } = await stripe.confirmSetup({
-        elements,
-        confirmParams: {
-          return_url: `${window.location.origin}/donation-success`,
-        },
-      });
+    try {
+      if (isSubscription) {
+        // For recurring donations, we need to confirm a SetupIntent
+        const { error, setupIntent } = await stripe.confirmSetup({
+          elements,
+          redirect: 'if_required',
+        });
 
-      if (error) {
-        if (error.type === "card_error" || error.type === "validation_error") {
-          setMessage(error.message || "An unexpected error occurred.");
-        } else {
-          setMessage("An unexpected error occurred.");
+        if (error) {
+          if (error.type === "card_error" || error.type === "validation_error") {
+            setMessage(error.message || "An unexpected error occurred.");
+          } else {
+            setMessage("An unexpected error occurred.");
+          }
+          setIsLoading(false);
+          return;
         }
-        setIsLoading(false);
-      }
-      // On success, the user will be redirected
-    } else {
-      // For one-time donations, confirm the PaymentIntent
-      const { error } = await stripe.confirmPayment({
-        elements,
-        confirmParams: {
-          return_url: `${window.location.origin}/donation-success`,
-          receipt_email: email || undefined,
-        },
-      });
 
-      // This point will only be reached if there is an immediate error
-      if (error) {
-        if (error.type === "card_error" || error.type === "validation_error") {
-          setMessage(error.message || "An unexpected error occurred.");
+        if (setupIntent && setupIntent.status === 'succeeded') {
+          // Setup was successful, now complete the subscription process
+          await completeSubscription(setupIntent.id);
+          setIsSuccess(true);
         } else {
-          setMessage("An unexpected error occurred.");
+          // For cases that require additional authentication
+          setMessage("Processing your recurring donation...");
         }
-        setIsLoading(false);
+      } else {
+        // For one-time donations, confirm the PaymentIntent
+        const { error, paymentIntent } = await stripe.confirmPayment({
+          elements,
+          redirect: 'if_required',
+          confirmParams: {
+            receipt_email: email || undefined,
+          }
+        });
+
+        // This point will only be reached if there is an immediate error or success
+        if (error) {
+          if (error.type === "card_error" || error.type === "validation_error") {
+            setMessage(error.message || "An unexpected error occurred.");
+          } else {
+            setMessage("An unexpected error occurred.");
+          }
+        } else if (paymentIntent && paymentIntent.status === 'succeeded') {
+          // Payment was successful
+          setIsSuccess(true);
+          setMessage("Your donation was successful! Thank you for supporting wildlife rescue.");
+        } else {
+          // For cases that require additional authentication
+          setMessage("Processing your donation...");
+        }
       }
+    } catch (err) {
+      console.error("Payment submission error:", err);
+      setMessage("An unexpected error occurred. Please try again.");
+    } finally {
+      setIsLoading(false);
     }
   };
 
