@@ -130,7 +130,7 @@ const WildlifeRescueSection = () => {
               <div className="p-1 text-center">
                 <h4 className="text-lg font-semibold text-primary">Hedgehog Rehabilitation</h4>
                 <img 
-                  src="/image_1747660440279.png" 
+                  src="/assets/image_1747660440279.png" 
                   alt="Wildlife rehabilitation - hedgehog" 
                   className="w-full h-auto object-contain mx-auto"
                 />
@@ -141,7 +141,7 @@ const WildlifeRescueSection = () => {
               <div className="p-1 text-center">
                 <h4 className="text-lg font-semibold text-primary">Deer Rehabilitation</h4>
                 <img 
-                  src="/image_1747660377748.png" 
+                  src="/assets/image_1747660377748.png" 
                   alt="Wildlife rehabilitation - deer" 
                   className="w-full h-auto object-contain mx-auto"
                 />
@@ -152,7 +152,7 @@ const WildlifeRescueSection = () => {
               <div className="p-1 text-center">
                 <h4 className="text-lg font-semibold text-primary">Fox Rehabilitation</h4>
                 <img 
-                  src="/image_1747657303916.png" 
+                  src="/assets/image_1747657303916.png" 
                   alt="Wildlife rehabilitation - fox" 
                   className="w-full h-auto object-contain mx-auto"
                 />
@@ -163,7 +163,7 @@ const WildlifeRescueSection = () => {
               <div className="p-1 text-center">
                 <h4 className="text-lg font-semibold text-primary">Bird Rehabilitation</h4>
                 <img 
-                  src="/image_1747657276539.png" 
+                  src="/assets/image_1747657276539.png" 
                   alt="Wildlife rehabilitation - birds" 
                   className="w-full h-auto object-contain mx-auto"
                 />
