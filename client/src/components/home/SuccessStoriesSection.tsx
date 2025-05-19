@@ -13,7 +13,7 @@ const SuccessStoriesSection = () => {
           {/* Success Story 1 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="/attached_assets/image_1747657237752.png" 
+              src="/assets/image_1747657237752.png" 
               alt="Rescued fox" 
               className="w-full h-56 object-cover"
             />
@@ -35,7 +35,7 @@ const SuccessStoriesSection = () => {
           {/* Success Story 2 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="/attached_assets/image_1747657255912.png" 
+              src="/assets/image_1747657255912.png" 
               alt="Rescued bird" 
               className="w-full h-56 object-cover"
             />
@@ -57,7 +57,7 @@ const SuccessStoriesSection = () => {
           {/* Success Story 3 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="/attached_assets/image_1747657368246.png" 
+              src="/assets/image_1747657368246.png" 
               alt="Rescued fox in recovery" 
               className="w-full h-56 object-cover"
             />
