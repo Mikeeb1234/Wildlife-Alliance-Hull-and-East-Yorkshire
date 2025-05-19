@@ -32,10 +32,10 @@ const Footer = () => {
             <h3 className="text-xl font-bold mb-4 font-heading">Support Us</h3>
             <ul className="space-y-2">
               <li><Link href="/donate" className="text-white/80 hover:text-white transition duration-300">Make a Donation</Link></li>
-              <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Volunteer</a></li>
-              <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Corporate Partnership</a></li>
-              <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Legacy Giving</a></li>
-              <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Fundraise for Us</a></li>
+              <li><Link href="/volunteer" className="text-white/80 hover:text-white transition duration-300">Volunteer</Link></li>
+              <li><Link href="/corporate" className="text-white/80 hover:text-white transition duration-300">Corporate Partnership</Link></li>
+              <li><Link href="/legacy" className="text-white/80 hover:text-white transition duration-300">Legacy Giving</Link></li>
+              <li><Link href="/fundraise" className="text-white/80 hover:text-white transition duration-300">Fundraise for Us</Link></li>
             </ul>
           </div>
           

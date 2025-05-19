@@ -11,6 +11,9 @@ import Volunteer from "@/pages/Volunteer";
 import Shop from "@/pages/Shop";
 import Supplies from "@/pages/Supplies";
 import Events from "@/pages/Events";
+import Corporate from "@/pages/Corporate";
+import Legacy from "@/pages/Legacy";
+import Fundraise from "@/pages/Fundraise";
 import { useEffect, useState } from "react";
 import BackToTop from "./components/shared/BackToTop";
 
@@ -24,6 +27,9 @@ function Router() {
       <Route path="/shop" component={Shop} />
       <Route path="/supplies" component={Supplies} />
       <Route path="/events" component={Events} />
+      <Route path="/corporate" component={Corporate} />
+      <Route path="/legacy" component={Legacy} />
+      <Route path="/fundraise" component={Fundraise} />
       <Route component={NotFound} />
     </Switch>
   );
