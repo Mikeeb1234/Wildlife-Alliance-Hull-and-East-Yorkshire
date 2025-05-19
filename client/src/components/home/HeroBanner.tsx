@@ -9,7 +9,7 @@ const HeroBanner = () => {
         className="relative bg-cover bg-center" 
         style={{ 
           backgroundImage: `url('https://images.unsplash.com/photo-1504006833117-8886a355efbf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')`,
-          height: "calc(75vh - 60px)" // Subtract space for the emergency banner
+          height: "calc(65vh - 60px)" // Subtract space for the emergency banner
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
@@ -27,7 +27,7 @@ const HeroBanner = () => {
               Helping Wildlife in Hull & East Yorkshire
             </h1>
             <p className="text-sm md:text-base mb-6 text-white/90 max-w-2xl mx-auto">
-              Here at The Wildlife Alliance, we are committed to helping animals of all shapes and sizes find their way in the world! With your help, we can endeavour to give animals a second chance when they find themselves in a pickle!
+              Here at The Wildlife Alliance, we are committed to helping animals of all shapes and sizes find their way in the world! With your help, we can give animals a second chance.
             </p>
           </div>
         </div>
