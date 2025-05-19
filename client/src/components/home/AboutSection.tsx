@@ -33,12 +33,12 @@ const AboutSection = () => {
           
           <div className="space-y-6">
             <img 
-              src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1280&h=800" 
+              src="/assets/image_1747657303916.png" 
               alt="Fox in natural habitat - Wildlife Alliance" 
               className="w-full h-auto rounded-xl shadow-md"
             />
             <img 
-              src="https://images.unsplash.com/photo-1526423474733-3c94c73e2e50?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1280&h=800" 
+              src="/assets/image_1747660440279.png" 
               alt="Hedgehog being rehabilitated - Wildlife Alliance" 
               className="w-full h-auto rounded-xl shadow-md"
             />

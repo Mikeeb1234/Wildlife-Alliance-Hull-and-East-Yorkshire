@@ -65,7 +65,7 @@ const NewsSection = () => {
           {/* News Item 3 */}
           <div className="bg-neutral-100 rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1503155776815-3305d1deab9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500" 
+              src="/assets/image_1747660440279.png" 
               alt="Hedgehog awareness" 
               className="w-full h-48 object-cover"
             />
