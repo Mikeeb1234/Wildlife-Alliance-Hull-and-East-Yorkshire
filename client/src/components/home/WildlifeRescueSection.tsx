@@ -90,14 +90,14 @@ const WildlifeRescueSection = () => {
             <div className="bg-primary text-white rounded-xl overflow-hidden shadow-md">
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-4 font-heading">Emergency Contact</h3>
-                <div className="bg-white/10 p-4 rounded-lg mb-6">
+                <div className="bg-red-600 p-4 rounded-lg mb-6">
                   <div className="flex items-center">
                     <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
-                      <i className="fas fa-phone-alt text-primary text-xl"></i>
+                      <i className="fas fa-phone-alt text-red-600 text-xl"></i>
                     </div>
                     <div>
-                      <p className="text-sm"><span className="text-red-600 font-semibold">24/7</span> Wildlife Rescue Hotline</p>
-                      <a href="tel:+441482765361" className="text-xl font-bold hover:underline">01482 765361</a>
+                      <p className="text-sm text-white">24/7 Wildlife Rescue Hotline</p>
+                      <a href="tel:+441482765361" className="text-xl font-bold text-white hover:underline">01482 765361</a>
                     </div>
                   </div>
                 </div>
