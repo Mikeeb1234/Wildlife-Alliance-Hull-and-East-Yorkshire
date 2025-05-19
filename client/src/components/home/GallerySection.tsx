@@ -1,3 +1,13 @@
+import foxImage from '../../assets/fox.png';
+import birdImage from '../../assets/bird.png';
+import chicksImage from '../../assets/chicks.png';
+import starlingsImage from '../../assets/starlings.png';
+import fox2Image from '../../assets/fox2.png';
+import catImage from '../../assets/cat.png';
+import crowImage from '../../assets/crow.png';
+import fox3Image from '../../assets/fox3.png';
+import ducklingsImage from '../../assets/ducklings.png';
+
 const GallerySection = () => {
   return (
     <section id="gallery" className="py-16 bg-neutral-100">
@@ -5,7 +15,7 @@ const GallerySection = () => {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary font-heading">Photo Gallery</h2>
           <p className="max-w-3xl mx-auto text-lg text-neutral-700">
-            A glimpse into our wildlife rescue and rehabilitation work.
+            A glimpse into our wildlife rescue and rehabilitation work in East Yorkshire.
           </p>
         </div>
 
@@ -13,8 +23,8 @@ const GallerySection = () => {
           {/* Gallery Image 1 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://pixabay.com/get/ge680e91b5e4e54ab95881ffd2d116ddb8d662b17aa4a7804ec9e48393a4863949b9a1e71a913f8704dd6b9f4f93ca7464c62852dc7fc784f79700e80055ab993_1280.jpg" 
-              alt="Rescued fox being treated" 
+              src={foxImage} 
+              alt="Rescued fox cub in rehabilitation" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -22,8 +32,8 @@ const GallerySection = () => {
           {/* Gallery Image 2 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://pixabay.com/get/gd2e61deb04461ea5eee12e202b539abd88c976e5a67d3645b4d87e6439367ae0627572521b5d0d88b67d923ce0abb17102f0e1ea0df67a38b18006e63e61cfa4_1280.jpg" 
-              alt="Owl in rehabilitation" 
+              src={birdImage} 
+              alt="Bird in aviary during rehabilitation" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -31,8 +41,8 @@ const GallerySection = () => {
           {/* Gallery Image 3 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://pixabay.com/get/g08e95daf4abf8272173ce6843bac6be999428912648518fcd0e0453339fb584b20981936e58824dc787d893d516b28ac4e5cf606c26866090aa511d8b68da6a4_1280.jpg" 
-              alt="Hedgehog receiving care" 
+              src={chicksImage} 
+              alt="Baby birds being cared for" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -40,8 +50,8 @@ const GallerySection = () => {
           {/* Gallery Image 4 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://pixabay.com/get/gd61e652050945ac7f374e6d8ce1ebb2569099d086e4854050818737e07d2ac10677cbd3cddade842c5208999b8c12d94a1a8b6247b4d423987a8b2e91f101332_1280.jpg" 
-              alt="Volunteer with rescued bird" 
+              src={starlingsImage} 
+              alt="Rescued starling chicks" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -49,8 +59,8 @@ const GallerySection = () => {
           {/* Gallery Image 5 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://images.unsplash.com/photo-1484406566174-9da000fda645?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600" 
-              alt="Deer being rehabilitated" 
+              src={fox2Image} 
+              alt="Fox in transport carrier during rescue" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -58,8 +68,8 @@ const GallerySection = () => {
           {/* Gallery Image 6 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://images.unsplash.com/photo-1535941339077-2dd1c7963098?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600" 
-              alt="Wildlife rescue team" 
+              src={catImage} 
+              alt="Rescued feral cat receiving care" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -67,8 +77,8 @@ const GallerySection = () => {
           {/* Gallery Image 7 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://images.unsplash.com/photo-1507666664345-c49223375e33?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600" 
-              alt="Squirrel rehabilitation" 
+              src={crowImage} 
+              alt="Juvenile crow being rehabilitated" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
@@ -76,8 +86,17 @@ const GallerySection = () => {
           {/* Gallery Image 8 */}
           <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square">
             <img 
-              src="https://images.unsplash.com/photo-1531523668299-e20047c89111?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600" 
-              alt="Wildlife release" 
+              src={fox3Image} 
+              alt="Fox recovering in care" 
+              className="w-full h-full object-cover hover:scale-105 transition duration-300"
+            />
+          </div>
+          
+          {/* Gallery Image 9 (Additional from the provided images) */}
+          <div className="overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 aspect-square lg:col-span-4 md:col-span-3 sm:col-span-2">
+            <img 
+              src={ducklingsImage} 
+              alt="Rescued ducklings being cared for" 
               className="w-full h-full object-cover hover:scale-105 transition duration-300"
             />
           </div>
