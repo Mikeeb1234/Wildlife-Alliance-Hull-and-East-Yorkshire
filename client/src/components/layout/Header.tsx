@@ -22,14 +22,10 @@ const Header = () => {
   return (
     <header className={`sticky top-0 z-50 bg-white ${isScrolled ? 'shadow-md' : ''}`}>
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between py-6">
+        <div className="flex items-center justify-between py-3">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <img 
-              src="/assets/logo.png" 
-              alt="The Wildlife Alliance - Hull & East Yorkshire" 
-              className="h-32 w-auto"
-            />
+            <span className="text-2xl font-bold text-primary font-heading">The Wildlife Alliance</span>
           </Link>
 
           {/* Emergency Call Button - Always visible on mobile */}
