@@ -28,7 +28,7 @@ const MissionSection = () => {
           {/* Mission Card 2 */}
           <div className="bg-neutral-100 rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="https://images.unsplash.com/photo-1544514446-096dce2baa59?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500" 
+              src="/assets/image_1747660377748.png" 
               alt="Deer rehabilitation - Wildlife Alliance" 
               className="w-full h-48 object-cover"
             />
