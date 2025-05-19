@@ -34,7 +34,7 @@ const HeroBanner = () => {
       </div>
 
       {/* Emergency contact banner */}
-      <div className="bg-red-600 py-4 text-white text-center mt-2">
+      <div className="bg-red-600 py-4 text-white text-center">
         <div className="container mx-auto px-4">
           <p className="font-medium text-lg">
             <i className="fas fa-exclamation-triangle mr-2"></i> 
