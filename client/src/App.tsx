@@ -8,6 +8,9 @@ import Home from "@/pages/Home";
 import Donate from "@/pages/Donate";
 import DonationSuccess from "@/pages/DonationSuccess";
 import Volunteer from "@/pages/Volunteer";
+import Shop from "@/pages/Shop";
+import Supplies from "@/pages/Supplies";
+import Events from "@/pages/Events";
 import { useEffect, useState } from "react";
 import BackToTop from "./components/shared/BackToTop";
 
@@ -18,6 +21,9 @@ function Router() {
       <Route path="/donate" component={Donate} />
       <Route path="/donation-success" component={DonationSuccess} />
       <Route path="/volunteer" component={Volunteer} />
+      <Route path="/shop" component={Shop} />
+      <Route path="/supplies" component={Supplies} />
+      <Route path="/events" component={Events} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -87,7 +87,7 @@ const SupportSection = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="/donate-supplies" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/supplies" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-gift text-primary mr-3"></i>
                     <span>Donate supplies</span>
                   </a>
