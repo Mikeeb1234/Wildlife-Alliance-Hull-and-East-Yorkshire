@@ -6,7 +6,7 @@ const HeroBanner = () => {
     <section id="home" className="relative">
       {/* Hero image with overlay */}
       <div 
-        className="relative h-[65vh] bg-cover bg-center" 
+        className="relative h-[60vh] bg-cover bg-center" 
         style={{ backgroundImage: `url('https://images.unsplash.com/photo-1504006833117-8886a355efbf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')` }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
@@ -34,9 +34,9 @@ const HeroBanner = () => {
       </div>
 
       {/* Emergency contact banner */}
-      <div className="bg-red-600 py-3 text-white text-center">
+      <div className="bg-red-600 py-4 text-white text-center mt-2">
         <div className="container mx-auto px-4">
-          <p className="font-medium">
+          <p className="font-medium text-lg">
             <i className="fas fa-exclamation-triangle mr-2"></i> 
             Wildlife emergency? Call our 24/7 rescue line: 
             <a href="tel:+441482765361" className="font-bold underline hover:no-underline ml-1">01482 765361</a>
