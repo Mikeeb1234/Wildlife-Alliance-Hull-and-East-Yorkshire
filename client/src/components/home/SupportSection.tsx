@@ -27,7 +27,7 @@ const SupportSection = () => {
                 <button className="py-2 px-4 rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition duration-300">£50</button>
                 <button className="py-2 px-4 rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition duration-300">Other</button>
               </div>
-              <a href="#" className="block w-full bg-accent hover:bg-yellow-600 text-white text-center py-3 rounded-full font-semibold transition duration-300">
+              <a href="/donate" className="block w-full bg-accent hover:bg-yellow-600 text-white text-center py-3 rounded-full font-semibold transition duration-300">
                 Donate Now
               </a>
             </div>
@@ -62,7 +62,7 @@ const SupportSection = () => {
                   <span className="text-neutral-700">Administrative support</span>
                 </li>
               </ul>
-              <a href="#" className="block w-full bg-secondary hover:bg-secondary/90 text-white text-center py-3 rounded-full font-semibold transition duration-300">
+              <a href="/volunteer" className="block w-full bg-secondary hover:bg-secondary/90 text-white text-center py-3 rounded-full font-semibold transition duration-300">
                 Apply to Volunteer
               </a>
             </div>
@@ -81,25 +81,25 @@ const SupportSection = () => {
               </p>
               <ul className="mb-6 space-y-3">
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/shop" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-store text-primary mr-3"></i>
                     <span>Shop our online store</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/donate-supplies" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-gift text-primary mr-3"></i>
                     <span>Donate supplies</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/events" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-calendar-alt text-primary mr-3"></i>
                     <span>Attend our events</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="https://facebook.com/TheWildlifeAlliance" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-share-alt text-primary mr-3"></i>
                     <span>Share on social media</span>
                   </a>
@@ -134,7 +134,7 @@ const SupportSection = () => {
                   <span className="text-neutral-700">Receive our quarterly newsletter</span>
                 </li>
               </ul>
-              <a href="#" className="inline-block bg-primary hover:bg-primary/90 text-white py-3 px-8 rounded-full font-semibold transition duration-300">
+              <a href="/donate?plan=monthly" className="inline-block bg-primary hover:bg-primary/90 text-white py-3 px-8 rounded-full font-semibold transition duration-300">
                 Become a Monthly Supporter
               </a>
             </div>
