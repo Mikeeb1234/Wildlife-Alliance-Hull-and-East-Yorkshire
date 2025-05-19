@@ -44,7 +44,7 @@ const Header = () => {
             <a href="tel:+441482765361" className="bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
               <i className="fas fa-phone-alt mr-1"></i> Emergency Rescue
             </a>
-            <a href="#support" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300">Donate</a>
+            <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300">Donate</Link>
           </nav>
 
           {/* Mobile menu button */}
@@ -66,7 +66,7 @@ const Header = () => {
             <a href="#success-stories" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Success Stories</a>
             <a href="#gallery" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Gallery</a>
             <a href="#contact" className="text-neutral-700 hover:text-primary font-medium py-2 transition duration-300" onClick={() => setIsMenuOpen(false)}>Contact</a>
-            <a href="#support" className="bg-accent hover:bg-yellow-600 text-white py-2 px-4 rounded-full font-semibold text-center transition duration-300 mt-2" onClick={() => setIsMenuOpen(false)}>Donate</a>
+            <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-2 px-4 rounded-full font-semibold text-center transition duration-300 mt-2" onClick={() => setIsMenuOpen(false)}>Donate</Link>
           </nav>
         </div>
       </div>
