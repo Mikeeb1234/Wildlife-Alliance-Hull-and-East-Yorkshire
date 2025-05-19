@@ -229,7 +229,7 @@ const WildlifeTriviaGame = () => {
     <section className="py-16 bg-neutral-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary font-heading">Wildlife Trivia</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary font-heading">Animal Trivia Quiz</h2>
           <p className="max-w-3xl mx-auto text-lg text-neutral-700">
             Test your knowledge about British wildlife and learn fascinating facts along the way!
           </p>
@@ -286,7 +286,7 @@ const WildlifeTriviaGame = () => {
                   <div className={`${currentQuestion.imageUrl ? 'md:w-2/3' : 'w-full'}`}>
                     <div className="mb-4 flex items-center justify-between">
                       <span className="text-sm font-medium text-neutral-500">
-                        Question {currentQuestionIndex + 1} of {triviaQuestions.length}
+                        Question {currentQuestionIndex !== null ? currentQuestionIndex + 1 : 0} of {currentQuestions.length}
                       </span>
                       <span className="text-sm font-medium text-primary">
                         Score: {score}
@@ -337,7 +337,7 @@ const WildlifeTriviaGame = () => {
                           whileTap={{ scale: 0.95 }}
                           disabled={isAnimating}
                         >
-                          {currentQuestionIndex === triviaQuestions.length - 1 ? 'See Results' : 'Next Question'}
+                          {currentQuestionIndex === currentQuestions.length - 1 ? 'See Results' : 'Next Question'}
                         </motion.button>
                       </motion.div>
                     )}

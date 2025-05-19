@@ -74,7 +74,7 @@ const WildlifeRescueSection = () => {
               <div className="bg-neutral-100 rounded-xl p-6 shadow-md">
                 <h3 className="text-xl font-bold mb-3 text-primary font-heading">Our Services</h3>
                 <ul className="space-y-2">
-                  <li className="flex items-center"><i className="fas fa-ambulance text-primary mr-2"></i> 24/7 rescue response</li>
+                  <li className="flex items-center"><i className="fas fa-ambulance text-primary mr-2"></i> <span className="text-red-600 font-semibold">24/7</span> rescue response</li>
                   <li className="flex items-center"><i className="fas fa-clinic-medical text-primary mr-2"></i> Wildlife hospital</li>
                   <li className="flex items-center"><i className="fas fa-home text-primary mr-2"></i> Rehabilitation facilities</li>
                   <li className="flex items-center"><i className="fas fa-phone text-primary mr-2"></i> Wildlife advice helpline</li>
@@ -96,7 +96,7 @@ const WildlifeRescueSection = () => {
                       <i className="fas fa-phone-alt text-primary text-xl"></i>
                     </div>
                     <div>
-                      <p className="text-sm">24/7 Wildlife Rescue Hotline</p>
+                      <p className="text-sm"><span className="text-red-600 font-semibold">24/7</span> Wildlife Rescue Hotline</p>
                       <a href="tel:+441482765361" className="text-xl font-bold hover:underline">01482 765361</a>
                     </div>
                   </div>
