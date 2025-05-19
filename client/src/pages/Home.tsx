@@ -7,7 +7,7 @@ import WildlifeRescueSection from "@/components/home/WildlifeRescueSection";
 import SuccessStoriesSection from "@/components/home/SuccessStoriesSection";
 import SupportSection from "@/components/home/SupportSection";
 import GallerySection from "@/components/home/GallerySection";
-import NewsSection from "@/components/home/NewsSection";
+import WildlifeTriviaGame from "@/components/home/WildlifeTriviaGame";
 import NewsletterSection from "@/components/home/NewsletterSection";
 import ContactSection from "@/components/home/ContactSection";
 
@@ -23,7 +23,7 @@ const Home = () => {
         <SuccessStoriesSection />
         <SupportSection />
         <GallerySection />
-        <NewsSection />
+        <WildlifeTriviaGame />
         <NewsletterSection />
         <ContactSection />
       </main>
