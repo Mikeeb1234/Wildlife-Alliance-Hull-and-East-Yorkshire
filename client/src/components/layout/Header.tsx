@@ -25,7 +25,11 @@ const Header = () => {
         <div className="flex items-center justify-between py-3">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <span className="text-2xl font-bold text-primary font-heading">The Wildlife Alliance</span>
+            <img 
+              src="/assets/logo.png" 
+              alt="The Wildlife Alliance - Hull & East Yorkshire" 
+              className="h-16 w-auto"
+            />
           </Link>
 
           {/* Emergency Call Button - Always visible on mobile */}
