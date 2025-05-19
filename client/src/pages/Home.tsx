@@ -8,6 +8,7 @@ import SuccessStoriesSection from "@/components/home/SuccessStoriesSection";
 import SupportSection from "@/components/home/SupportSection";
 import GallerySection from "@/components/home/GallerySection";
 import WildlifeTriviaGame from "@/components/home/WildlifeTriviaGame";
+import ReviewsSection from "@/components/home/ReviewsSection";
 import NewsletterSection from "@/components/home/NewsletterSection";
 import ContactSection from "@/components/home/ContactSection";
 import MailingListPopup from "@/components/shared/MailingListPopup";
@@ -27,6 +28,7 @@ const Home = () => {
         <div id="trivia-quiz">
           <WildlifeTriviaGame />
         </div>
+        <ReviewsSection />
         <NewsletterSection />
         <ContactSection />
       </main>
