@@ -41,7 +41,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4 font-heading">Emergency</h3>
             <p className="text-white/80 mb-2">Wildlife Emergency Hotline:</p>
-            <a href="tel:+441234567890" className="text-white font-bold text-xl hover:underline mb-4 block">01234 567890</a>
+            <a href="tel:+441482765361" className="text-white font-bold text-xl hover:underline mb-4 block">01482 765361</a>
             <p className="text-white/80 mb-4">
               Available 24/7 for wildlife emergencies in Hull and East Yorkshire.
             </p>

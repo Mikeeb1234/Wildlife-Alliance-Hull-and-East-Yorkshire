@@ -36,7 +36,7 @@ const HeroBanner = () => {
           <p className="font-medium">
             <i className="fas fa-exclamation-triangle mr-2"></i> 
             Wildlife emergency? Call our 24/7 rescue line: 
-            <a href="tel:+441234567890" className="font-bold underline hover:no-underline ml-1">01234 567890</a>
+            <a href="tel:+441482765361" className="font-bold underline hover:no-underline ml-1">01482 765361</a>
           </p>
         </div>
       </div>

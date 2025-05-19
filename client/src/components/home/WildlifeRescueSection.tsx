@@ -27,7 +27,7 @@ const WildlifeRescueSection = () => {
                   <div className="bg-primary text-white rounded-full w-8 h-8 flex-shrink-0 flex items-center justify-center mr-4 mt-1">2</div>
                   <div>
                     <h4 className="text-lg font-semibold mb-1">Call Our Emergency Helpline</h4>
-                    <p className="text-neutral-700">Contact our 24/7 rescue line at <a href="tel:+441234567890" className="text-primary font-medium">01234 567890</a> for guidance specific to the situation.</p>
+                    <p className="text-neutral-700">Contact our 24/7 rescue line at <a href="tel:+441482765361" className="text-primary font-medium">01482 765361</a> for guidance specific to the situation.</p>
                   </div>
                 </div>
                 
@@ -97,7 +97,7 @@ const WildlifeRescueSection = () => {
                     </div>
                     <div>
                       <p className="text-sm">24/7 Wildlife Rescue Hotline</p>
-                      <a href="tel:+441234567890" className="text-xl font-bold hover:underline">01234 567890</a>
+                      <a href="tel:+441482765361" className="text-xl font-bold hover:underline">01482 765361</a>
                     </div>
                   </div>
                 </div>

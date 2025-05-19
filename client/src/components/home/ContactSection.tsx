@@ -82,8 +82,8 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Phone</p>
-                    <p>General Inquiries: <a href="tel:+441234567891" className="text-primary hover:underline">01234 567891</a></p>
-                    <p>Wildlife Emergency: <a href="tel:+441234567890" className="font-bold text-red-600 hover:underline">01234 567890</a></p>
+                    <p>General Inquiries: <a href="tel:+441482765361" className="text-primary hover:underline">01482 765361</a></p>
+                    <p>Wildlife Emergency: <a href="tel:+441482765361" className="font-bold text-red-600 hover:underline">01482 765361</a></p>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -92,7 +92,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Email</p>
-                    <p><a href="mailto:info@wildlifealliance.org.uk" className="text-primary hover:underline">info@wildlifealliance.org.uk</a></p>
+                    <p><a href="mailto:wildlifealliance22@outlook.com" className="text-primary hover:underline">wildlifealliance22@outlook.com</a></p>
                   </div>
                 </li>
                 <li className="flex items-start">

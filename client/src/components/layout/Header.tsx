@@ -29,7 +29,7 @@ const Header = () => {
           </Link>
 
           {/* Emergency Call Button - Always visible on mobile */}
-          <a href="tel:+441234567890" className="md:hidden bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
+          <a href="tel:+441482765361" className="md:hidden bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
             <i className="fas fa-phone-alt mr-1"></i> Emergency
           </a>
 
@@ -41,7 +41,7 @@ const Header = () => {
             <a href="#success-stories" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Success Stories</a>
             <a href="#gallery" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Gallery</a>
             <a href="#contact" className="text-neutral-700 hover:text-primary font-medium transition duration-300">Contact</a>
-            <a href="tel:+441234567890" className="bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
+            <a href="tel:+441482765361" className="bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-full text-sm font-semibold transition duration-300">
               <i className="fas fa-phone-alt mr-1"></i> Emergency Rescue
             </a>
             <a href="#support" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300">Donate</a>
