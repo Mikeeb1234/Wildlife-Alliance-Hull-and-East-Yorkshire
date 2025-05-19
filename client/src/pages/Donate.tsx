@@ -204,6 +204,8 @@ const Donate = () => {
                         amount={donationAmount || 0}
                         email={donorEmail}
                         donationType={donationType}
+                        isSubscription={isSubscription}
+                        customerId={customerId}
                       />
                     </Elements>
                   ) : (
