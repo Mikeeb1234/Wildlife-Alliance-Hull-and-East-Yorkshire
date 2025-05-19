@@ -6,27 +6,27 @@ const HeroBanner = () => {
     <section id="home" className="relative">
       {/* Hero image with overlay */}
       <div 
-        className="relative h-[85vh] bg-cover bg-center" 
+        className="relative h-[80vh] bg-cover bg-center" 
         style={{ backgroundImage: `url('https://images.unsplash.com/photo-1504006833117-8886a355efbf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')` }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 to-black/50"></div>
         
-        <div className="container mx-auto px-4 h-full flex flex-col items-center justify-center relative z-10">
-          <div className="mb-12 flex flex-col items-center">
+        <div className="container mx-auto px-4 h-full flex flex-col items-center justify-center relative z-10 pb-12">
+          <div className="mb-8 flex flex-col items-center">
             <img 
               src="/logo.png" 
               alt="The Wildlife Alliance - Hull & East Yorkshire" 
-              className="w-80 h-auto mb-6"
+              className="w-72 h-auto mb-4"
             />
           </div>
           <div className="max-w-3xl text-white text-center">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 font-heading">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4 font-heading">
               Helping Wildlife in Hull & East Yorkshire
             </h1>
-            <p className="text-xl md:text-2xl mb-4 text-white/90">
+            <p className="text-lg md:text-xl mb-3 text-white/90">
               Rescuing, rehabilitating, and releasing British wildlife in need since 2010
             </p>
-            <p className="text-lg md:text-xl mb-8 text-white/90">
+            <p className="text-base md:text-lg mb-6 text-white/90 max-w-2xl mx-auto">
               Here at The Wildlife Alliance, we are committed to helping animals of all shapes and sizes find their way in the world! With your help, we can endeavour to give animals a second chance when they find themselves in a pickle!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
