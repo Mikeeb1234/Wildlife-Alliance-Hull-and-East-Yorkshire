@@ -126,36 +126,48 @@ const WildlifeRescueSection = () => {
               </div>
             </div>
             
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md">
-              <img 
-                src="/attached_assets/image_1747660440279.png" 
-                alt="Wildlife rehabilitation - hedgehog" 
-                className="w-full h-auto"
-              />
+            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
+              <div className="p-1 text-center">
+                <h4 className="text-lg font-semibold text-primary">Hedgehog Rehabilitation</h4>
+                <img 
+                  src="/attached_assets/image_1747660440279.png" 
+                  alt="Wildlife rehabilitation - hedgehog" 
+                  className="w-full h-auto object-contain mx-auto"
+                />
+              </div>
             </div>
             
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md">
-              <img 
-                src="/attached_assets/image_1747660377748.png" 
-                alt="Wildlife rehabilitation - deer" 
-                className="w-full h-auto"
-              />
+            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
+              <div className="p-1 text-center">
+                <h4 className="text-lg font-semibold text-primary">Deer Rehabilitation</h4>
+                <img 
+                  src="/attached_assets/image_1747660377748.png" 
+                  alt="Wildlife rehabilitation - deer" 
+                  className="w-full h-auto object-contain mx-auto"
+                />
+              </div>
             </div>
             
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md">
-              <img 
-                src="/attached_assets/image_1747657303916.png" 
-                alt="Wildlife rehabilitation - fox" 
-                className="w-full h-auto"
-              />
+            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
+              <div className="p-1 text-center">
+                <h4 className="text-lg font-semibold text-primary">Fox Rehabilitation</h4>
+                <img 
+                  src="/attached_assets/image_1747657303916.png" 
+                  alt="Wildlife rehabilitation - fox" 
+                  className="w-full h-auto object-contain mx-auto"
+                />
+              </div>
             </div>
             
-            <div className="mt-6 rounded-xl overflow-hidden shadow-md">
-              <img 
-                src="/attached_assets/image_1747657276539.png" 
-                alt="Wildlife rehabilitation - birds" 
-                className="w-full h-auto"
-              />
+            <div className="mt-6 rounded-xl overflow-hidden shadow-md bg-neutral-50">
+              <div className="p-1 text-center">
+                <h4 className="text-lg font-semibold text-primary">Bird Rehabilitation</h4>
+                <img 
+                  src="/attached_assets/image_1747657276539.png" 
+                  alt="Wildlife rehabilitation - birds" 
+                  className="w-full h-auto object-contain mx-auto"
+                />
+              </div>
             </div>
             
             <div className="mt-6 bg-neutral-100 rounded-xl p-6 shadow-md">
