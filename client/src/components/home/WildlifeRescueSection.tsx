@@ -128,8 +128,16 @@ const WildlifeRescueSection = () => {
             
             <div className="mt-6 rounded-xl overflow-hidden shadow-md">
               <img 
-                src="https://images.unsplash.com/photo-1516934024742-b461fba47600?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-                alt="Wildlife rehabilitation - hedgehog" 
+                src="/attached_assets/image_1747657303916.png" 
+                alt="Wildlife rehabilitation - fox" 
+                className="w-full h-auto"
+              />
+            </div>
+            
+            <div className="mt-6 rounded-xl overflow-hidden shadow-md">
+              <img 
+                src="/attached_assets/image_1747657276539.png" 
+                alt="Wildlife rehabilitation - birds" 
                 className="w-full h-auto"
               />
             </div>

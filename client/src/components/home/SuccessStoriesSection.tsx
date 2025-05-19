@@ -13,15 +13,15 @@ const SuccessStoriesSection = () => {
           {/* Success Story 1 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="https://pixabay.com/get/gd95d4b6ed14a9eeb493dfa28eae09a90b7ec4647f0dc661c97f8dbd6f91c42abddebff0d06f2c63c76e0dbe2f06e64fc_1280.jpg" 
-              alt="Rescued hedgehog" 
+              src="/attached_assets/image_1747657237752.png" 
+              alt="Rescued fox" 
               className="w-full h-56 object-cover"
             />
             <div className="p-6">
               <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800 mb-4">Released</span>
-              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Hoglet Rescue Success</h3>
+              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Fox Rescue Success</h3>
               <p className="text-neutral-700 mb-4">
-                This tiny orphaned hoglet was found alone in a garden in Cottingham. After 8 weeks of specialized care in our wildlife hospital, it reached a healthy weight and was successfully released back into a safe garden habitat.
+                This young fox was found injured in a garden in Cottingham. After 4 weeks of specialized care in our wildlife hospital, it made a full recovery and was successfully released back into a safe habitat near where it was found.
               </p>
               <a href="#" className="text-primary hover:text-secondary font-medium transition duration-300 flex items-center">
                 Read full story
@@ -35,15 +35,15 @@ const SuccessStoriesSection = () => {
           {/* Success Story 2 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="https://pixabay.com/get/g97eb908ecba1347845fd17d70d2bc3a2f3d8a3c42d3ea5e5d7ea73d22c03f68a1ac01ccd88cb62b00b19e8e5711c6a96_1280.jpg" 
-              alt="Rescued tawny owl" 
+              src="/attached_assets/image_1747657255912.png" 
+              alt="Rescued bird" 
               className="w-full h-56 object-cover"
             />
             <div className="p-6">
               <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800 mb-4">Released</span>
-              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Tawny Owl Recovery</h3>
+              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Songbird Recovery</h3>
               <p className="text-neutral-700 mb-4">
-                This beautiful tawny owl was rescued after being found injured by the roadside near Hessle. After treatment for a wing injury and concussion, we were thrilled to release him back to the wild in the same area where he was found.
+                This beautiful bird was rescued after being found injured by a cat near Hessle. After treatment and rehabilitation, we were thrilled to release it back to the wild in the same area where it was found, now fully recovered.
               </p>
               <a href="#" className="text-primary hover:text-secondary font-medium transition duration-300 flex items-center">
                 Read full story
@@ -57,15 +57,15 @@ const SuccessStoriesSection = () => {
           {/* Success Story 3 */}
           <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
             <img 
-              src="https://pixabay.com/get/gde4e5af7c6fc0cc723a2efbbf6a0e9f0a4bbfed7b4a1ecdbd2d33abe1e2f42fa4c60c3c5fe25b58b6e6eb13c8ae4a6de_1280.jpg" 
-              alt="Rescued fox cub" 
+              src="/attached_assets/image_1747657368246.png" 
+              alt="Rescued fox in recovery" 
               className="w-full h-56 object-cover"
             />
             <div className="p-6">
               <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800 mb-4">Released</span>
-              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Fox Cub Family Reunion</h3>
+              <h3 className="text-xl font-bold mb-3 text-primary font-heading">Fox Recovery Success</h3>
               <p className="text-neutral-700 mb-4">
-                These three fox cubs were found abandoned in Beverley after their mother was sadly killed. After six weeks of specialist care, they were strong enough to be released together into a carefully selected wild habitat in East Yorkshire.
+                This adult fox was found injured in Beverley after being hit by a car. After six weeks of specialist care and recovery time, it was strong enough to be released back into a carefully selected wild habitat in East Yorkshire.
               </p>
               <a href="#" className="text-primary hover:text-secondary font-medium transition duration-300 flex items-center">
                 Read full story
