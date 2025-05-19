@@ -58,12 +58,6 @@ const SuccessStoriesSection = () => {
             </div>
           </div>
         </div>
-
-        <div className="mt-12 text-center">
-          <a href="#" className="bg-primary hover:bg-primary/90 text-white py-3 px-8 rounded-full font-semibold transition duration-300 inline-block">
-            View More Success Stories
-          </a>
-        </div>
       </div>
     </section>
   );
