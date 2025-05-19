@@ -1,12 +1,13 @@
-import foxImage from '../../assets/fox.png';
-import birdImage from '../../assets/bird.png';
-import chicksImage from '../../assets/chicks.png';
-import starlingsImage from '../../assets/starlings.png';
-import fox2Image from '../../assets/fox2.png';
-import catImage from '../../assets/cat.png';
-import crowImage from '../../assets/crow.png';
-import fox3Image from '../../assets/fox3.png';
-import ducklingsImage from '../../assets/ducklings.png';
+// Access the images directly from public assets folder
+const foxImage = '/fox.png';
+const birdImage = '/bird.png';
+const chicksImage = '/chicks.png';
+const starlingsImage = '/starlings.png';
+const fox2Image = '/fox2.png';
+const catImage = '/cat.png';
+const crowImage = '/crow.png';
+const fox3Image = '/fox3.png';
+const ducklingsImage = '/ducklings.png';
 
 const GallerySection = () => {
   return (

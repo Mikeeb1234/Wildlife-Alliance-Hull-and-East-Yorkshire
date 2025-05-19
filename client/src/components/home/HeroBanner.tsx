@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import logo from '../../assets/logo.png';
 
 const HeroBanner = () => {
   return (
@@ -15,7 +14,7 @@ const HeroBanner = () => {
         <div className="container mx-auto px-4 h-full flex flex-col items-center justify-center relative z-10">
           <div className="mb-12 flex flex-col items-center">
             <img 
-              src={logo} 
+              src="/logo.png" 
               alt="The Wildlife Alliance - Hull & East Yorkshire" 
               className="w-80 h-auto mb-6"
             />
