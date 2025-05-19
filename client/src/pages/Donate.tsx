@@ -82,6 +82,16 @@ const Donate = () => {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-grow">
+        <div className="container mx-auto pt-4 px-4">
+          <Link to="/">
+            <button className="flex items-center text-primary hover:text-primary/80 transition-colors mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                <path fillRule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clipRule="evenodd" />
+              </svg>
+              Back to Home
+            </button>
+          </Link>
+        </div>
         {/* Hero Banner for Donation Page */}
         <div className="relative bg-cover bg-center h-[300px]" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=600')` }}>
           <div className="absolute inset-0 bg-gradient-to-r from-primary/80 to-primary/50"></div>
