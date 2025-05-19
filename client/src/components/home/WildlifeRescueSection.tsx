@@ -174,19 +174,19 @@ const WildlifeRescueSection = () => {
               <h3 className="text-xl font-bold mb-3 text-primary font-heading">Download Resources</h3>
               <ul className="space-y-3">
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/resources/wildlife-first-aid-guide.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
                     <span>Wildlife First Aid Guide</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/resources/garden-wildlife-tips.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
                     <span>Garden Wildlife Tips</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
+                  <a href="/resources/british-wildlife-guide.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center p-3 bg-white rounded-lg hover:bg-neutral-200 transition duration-300">
                     <i className="fas fa-file-pdf text-red-500 mr-3 text-xl"></i>
                     <span>British Wildlife Guide</span>
                   </a>
