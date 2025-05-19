@@ -14,9 +14,9 @@ const HeroBanner = () => {
         <div className="container mx-auto px-4 h-full flex flex-col items-center justify-center relative z-10">
           <div className="mb-4 flex flex-col items-center">
             <img 
-              src="/logo.png" 
+              src="/assets/logo.png" 
               alt="The Wildlife Alliance - Hull & East Yorkshire" 
-              className="w-64 h-auto mb-3"
+              className="w-80 h-auto mb-3"
             />
           </div>
           <div className="max-w-3xl text-white text-center">
