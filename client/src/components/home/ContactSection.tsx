@@ -101,7 +101,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Address</p>
-                    <p>Wildlife Rescue Center<br />123 Nature Lane<br />Hull, HU1 2AB<br />East Yorkshire</p>
+                    <p>Wildlife Rescue Center<br />Walkington<br />East Yorkshire<br />HU17</p>
                   </div>
                 </li>
                 <li className="flex items-start">
