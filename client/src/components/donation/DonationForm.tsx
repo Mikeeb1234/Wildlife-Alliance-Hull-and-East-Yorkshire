@@ -2,7 +2,8 @@ import { useState, useEffect } from "react";
 import {
   PaymentElement,
   useStripe,
-  useElements
+  useElements,
+  AddressElement
 } from "@stripe/react-stripe-js";
 import { Button } from "@/components/ui/button";
 import { Loader2 } from "lucide-react";
@@ -12,15 +13,25 @@ interface DonationFormProps {
   amount: number;
   email: string;
   donationType: string;
+  isSubscription?: boolean;
+  customerId?: string;
 }
 
-const DonationForm = ({ clientSecret, amount, email, donationType }: DonationFormProps) => {
+const DonationForm = ({ 
+  clientSecret, 
+  amount, 
+  email, 
+  donationType, 
+  isSubscription = false,
+  customerId
+}: DonationFormProps) => {
   const stripe = useStripe();
   const elements = useElements();
 
   const [message, setMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [setupIntentId, setSetupIntentId] = useState<string | null>(null);
 
   useEffect(() => {
     if (!stripe) {
@@ -32,24 +43,76 @@ const DonationForm = ({ clientSecret, amount, email, donationType }: DonationFor
     }
 
     // Check the payment status on component load
-    stripe.retrievePaymentIntent(clientSecret).then(({ paymentIntent }) => {
-      switch (paymentIntent?.status) {
-        case "succeeded":
-          setMessage("Payment succeeded!");
-          setIsSuccess(true);
-          break;
-        case "processing":
-          setMessage("Your payment is processing.");
-          break;
-        case "requires_payment_method":
-          setMessage("Please provide your payment details.");
-          break;
-        default:
-          setMessage("Something went wrong.");
-          break;
+    if (isSubscription) {
+      stripe.retrieveSetupIntent(clientSecret).then(({ setupIntent }) => {
+        setSetupIntentId(setupIntent?.id || null);
+        
+        switch (setupIntent?.status) {
+          case "succeeded":
+            setMessage("Your payment method has been saved!");
+            completeSubscription(setupIntent.id);
+            break;
+          case "processing":
+            setMessage("Your payment method is being processed.");
+            break;
+          case "requires_payment_method":
+            setMessage("Please provide your payment details for your monthly donation.");
+            break;
+          default:
+            setMessage("Something went wrong.");
+            break;
+        }
+      });
+    } else {
+      stripe.retrievePaymentIntent(clientSecret).then(({ paymentIntent }) => {
+        switch (paymentIntent?.status) {
+          case "succeeded":
+            setMessage("Payment succeeded!");
+            setIsSuccess(true);
+            break;
+          case "processing":
+            setMessage("Your payment is processing.");
+            break;
+          case "requires_payment_method":
+            setMessage("Please provide your payment details.");
+            break;
+          default:
+            setMessage("Something went wrong.");
+            break;
+        }
+      });
+    }
+  }, [stripe, clientSecret, isSubscription]);
+
+  const completeSubscription = async (setupIntentId: string) => {
+    if (!customerId) return;
+    
+    try {
+      const response = await fetch('/api/complete-subscription', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          setupIntentId,
+          customerId,
+          amount
+        }),
+      });
+
+      const data = await response.json();
+      
+      if (data.success) {
+        setIsSuccess(true);
+        setMessage("Your monthly donation has been set up successfully!");
+      } else {
+        setMessage("There was an issue setting up your recurring donation.");
       }
-    });
-  }, [stripe, clientSecret]);
+    } catch (error) {
+      console.error('Error completing subscription:', error);
+      setMessage("Failed to complete your subscription setup.");
+    }
+  };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -62,27 +125,44 @@ const DonationForm = ({ clientSecret, amount, email, donationType }: DonationFor
 
     setIsLoading(true);
 
-    const { error } = await stripe.confirmPayment({
-      elements,
-      confirmParams: {
-        // Make sure to change this to your payment completion page
-        return_url: `${window.location.origin}/donation-success`,
-        receipt_email: email || undefined,
-      },
-    });
+    if (isSubscription) {
+      // For recurring donations, we need to confirm a SetupIntent
+      const { error } = await stripe.confirmSetup({
+        elements,
+        confirmParams: {
+          return_url: `${window.location.origin}/donation-success`,
+        },
+      });
 
-    // This point will only be reached if there is an immediate error when
-    // confirming the payment. Otherwise, your customer will be redirected to
-    // your `return_url`. For some payment methods like iDEAL, your customer will
-    // be redirected to an intermediate site first to authorize the payment, then
-    // redirected to the `return_url`.
-    if (error.type === "card_error" || error.type === "validation_error") {
-      setMessage(error.message || "An unexpected error occurred.");
+      if (error) {
+        if (error.type === "card_error" || error.type === "validation_error") {
+          setMessage(error.message || "An unexpected error occurred.");
+        } else {
+          setMessage("An unexpected error occurred.");
+        }
+        setIsLoading(false);
+      }
+      // On success, the user will be redirected
     } else {
-      setMessage("An unexpected error occurred.");
-    }
+      // For one-time donations, confirm the PaymentIntent
+      const { error } = await stripe.confirmPayment({
+        elements,
+        confirmParams: {
+          return_url: `${window.location.origin}/donation-success`,
+          receipt_email: email || undefined,
+        },
+      });
 
-    setIsLoading(false);
+      // This point will only be reached if there is an immediate error
+      if (error) {
+        if (error.type === "card_error" || error.type === "validation_error") {
+          setMessage(error.message || "An unexpected error occurred.");
+        } else {
+          setMessage("An unexpected error occurred.");
+        }
+        setIsLoading(false);
+      }
+    }
   };
 
   if (isSuccess) {

@@ -23,6 +23,8 @@ const Donate = () => {
   const [giftAid, setGiftAid] = useState<boolean>(false);
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
+  const [isSubscription, setIsSubscription] = useState<boolean>(false);
+  const [customerId, setCustomerId] = useState<string | undefined>(undefined);
 
   const appearance = {
     theme: 'stripe',
@@ -59,6 +61,15 @@ const Donate = () => {
       setDonationAmount(amount);
       setDonorEmail(email);
       setDonationType(type);
+      
+      // Handle subscription data if applicable
+      if (data.isSubscription) {
+        setIsSubscription(true);
+        setCustomerId(data.customerId);
+      } else {
+        setIsSubscription(false);
+        setCustomerId(undefined);
+      }
     } catch (err: any) {
       setError(err.message || "An error occurred during payment processing");
       console.error("Error:", err);
