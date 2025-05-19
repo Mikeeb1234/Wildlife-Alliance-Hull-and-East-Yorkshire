@@ -52,7 +52,7 @@ const EmailSubscribe = ({
       toast({
         title: "Subscription Successful!",
         description: "Thank you for subscribing to our newsletter.",
-        variant: "success"
+        variant: "default"
       });
     } catch (error: any) {
       // Handle validation errors

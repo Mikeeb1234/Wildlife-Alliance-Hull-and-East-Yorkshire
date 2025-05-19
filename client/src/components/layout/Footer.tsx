@@ -1,11 +1,12 @@
 import { Link } from "wouter";
+import EmailSubscribe from "@/components/shared/EmailSubscribe";
 
 const Footer = () => {
   return (
     <footer className="bg-primary text-white pt-16 pb-8">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-          <div>
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
+          <div className="md:col-span-3">
             <h3 className="text-xl font-bold mb-4 font-heading">The Wildlife Alliance</h3>
             <p className="mb-4 text-white/80">
               Rescuing, rehabilitating, and releasing British wildlife in Hull and East Yorkshire.
@@ -15,7 +16,7 @@ const Footer = () => {
             </p>
           </div>
           
-          <div>
+          <div className="md:col-span-2">
             <h3 className="text-xl font-bold mb-4 font-heading">Quick Links</h3>
             <ul className="space-y-2">
               <li><a href="#home" className="text-white/80 hover:text-white transition duration-300">Home</a></li>
@@ -27,10 +28,10 @@ const Footer = () => {
             </ul>
           </div>
           
-          <div>
+          <div className="md:col-span-2">
             <h3 className="text-xl font-bold mb-4 font-heading">Support Us</h3>
             <ul className="space-y-2">
-              <li><a href="#support" className="text-white/80 hover:text-white transition duration-300">Make a Donation</a></li>
+              <li><Link href="/donate" className="text-white/80 hover:text-white transition duration-300">Make a Donation</Link></li>
               <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Volunteer</a></li>
               <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Corporate Partnership</a></li>
               <li><a href="#" className="text-white/80 hover:text-white transition duration-300">Legacy Giving</a></li>
@@ -38,16 +39,28 @@ const Footer = () => {
             </ul>
           </div>
           
-          <div>
+          <div className="md:col-span-2">
             <h3 className="text-xl font-bold mb-4 font-heading">Emergency</h3>
             <p className="text-white/80 mb-2">Wildlife Emergency Hotline:</p>
             <a href="tel:+441482765361" className="text-white font-bold text-xl hover:underline mb-4 block">01482 765361</a>
             <p className="text-white/80 mb-4">
               Available 24/7 for wildlife emergencies in Hull and East Yorkshire.
             </p>
-            <a href="#support" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300 inline-block">
+            <Link href="/donate" className="bg-accent hover:bg-yellow-600 text-white py-2 px-6 rounded-full font-semibold transition duration-300 inline-block">
               Support Our Work
-            </a>
+            </Link>
+          </div>
+
+          <div className="md:col-span-3">
+            <h3 className="text-xl font-bold mb-4 font-heading">Newsletter</h3>
+            <div className="bg-white/10 rounded-lg p-4">
+              <EmailSubscribe 
+                title=""
+                description="Stay updated with our rescue stories, wildlife tips, and upcoming events."
+                buttonText="Subscribe"
+                className="bg-transparent p-0"
+              />
+            </div>
           </div>
         </div>
         

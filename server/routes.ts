@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import Stripe from "stripe";
 import { storage } from "./storage";
-import { insertContactMessageSchema } from "@shared/schema";
+import { insertContactMessageSchema, insertSubscriberSchema } from "@shared/schema";
 
 if (!process.env.STRIPE_SECRET_KEY) {
   throw new Error('Missing required Stripe secret: STRIPE_SECRET_KEY');
@@ -34,6 +34,43 @@ export async function registerRoutes(app: Express): Promise<Server> {
     } catch (error) {
       console.error("Error saving contact message:", error);
       res.status(500).json({ message: "Failed to save contact message" });
+    }
+  });
+
+  // Email subscribe endpoint
+  app.post("/api/subscribe", async (req, res) => {
+    try {
+      const validatedData = insertSubscriberSchema.safeParse(req.body);
+      
+      if (!validatedData.success) {
+        return res.status(400).json({ 
+          message: "Invalid subscription data", 
+          errors: validatedData.error.errors 
+        });
+      }
+
+      // Check if email already exists
+      const existingSubscriber = await storage.getSubscriberByEmail(validatedData.data.email);
+      if (existingSubscriber) {
+        return res.status(200).json({ 
+          message: "Email already subscribed",
+          data: existingSubscriber,
+          alreadySubscribed: true
+        });
+      }
+
+      const subscriber = await storage.createSubscriber(validatedData.data);
+      
+      // Here you could integrate with your email service (e.g., SendGrid) 
+      // to send a welcome email to the new subscriber
+      
+      res.status(201).json({
+        message: "Subscription successful",
+        data: subscriber
+      });
+    } catch (error) {
+      console.error("Error processing subscription:", error);
+      res.status(500).json({ message: "Failed to process subscription" });
     }
   });
 
