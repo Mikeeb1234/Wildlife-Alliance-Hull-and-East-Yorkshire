@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "wouter";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import BackButton from "@/components/shared/BackButton";
 
 const DonationSuccess = () => {
   const [paymentStatus, setPaymentStatus] = useState<string>("successful");
@@ -25,6 +26,7 @@ const DonationSuccess = () => {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-grow py-16">
+        <BackButton />
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto bg-white rounded-xl shadow-md p-8 text-center">
             {paymentStatus === "succeeded" || paymentStatus === "successful" ? (
