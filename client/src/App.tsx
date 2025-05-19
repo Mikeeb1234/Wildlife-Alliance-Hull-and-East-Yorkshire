@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Donate from "@/pages/Donate";
 import DonationSuccess from "@/pages/DonationSuccess";
+import Volunteer from "@/pages/Volunteer";
 import { useEffect, useState } from "react";
 import BackToTop from "./components/shared/BackToTop";
 
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/donate" component={Donate} />
       <Route path="/donation-success" component={DonationSuccess} />
+      <Route path="/volunteer" component={Volunteer} />
       <Route component={NotFound} />
     </Switch>
   );
